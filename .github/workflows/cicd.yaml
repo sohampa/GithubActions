@@ -7,16 +7,19 @@ jobs:
       - name: Checkout Code
         run: echo "Code checkout step"
   build:
+    needs: code
     runs-on: ubuntu-latest
     steps:
       - name: Build Code
         run: echo "Build step"
   test:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - name: Run Tests
         run: echo "Test step"
   deploy:
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploy Code
