@@ -5,19 +5,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: echo "Code checkout step"
+        run: echo "Code checkout step"
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Build Code
-        uses: echo "Build step"
+        run: echo "Build step"
   test:
     runs-on: ubuntu-latest
     steps:
       - name: Run Tests
-        uses: echo "Test step"
+        run: echo "Test step"
   deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy Code
-        uses: echo "Deploy step"
+        run: echo "Deploy step"
